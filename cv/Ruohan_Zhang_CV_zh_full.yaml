@@ -20,6 +20,7 @@ cv:
       - institution: 伊利诺伊大学厄巴纳-香槟分校（UIUC）
         area: 电气与计算机工程
         degree: 博士在读
+        expected_graduation: 预计2028年5月毕业
         start_date: 2023-09
         end_date: present
         summary: '导师：Wenzhen Yuan；2025年5月获同专业硕士学位'
@@ -193,7 +194,9 @@ design:
         **INSTITUTION**
         AREA · DEGREE
         SUMMARY
-      date_and_location_column: DATE
+      date_and_location_column: |-
+        DATE
+        EXPECTED_GRADUATION
     experience_entry:
       main_column: |-
         **COMPANY**

@@ -21,6 +21,7 @@ cv:
       - institution: 伊利诺伊大学厄巴纳-香槟分校（UIUC）
         area: 电气与计算机工程
         degree: 博士在读
+        expected_graduation: 预计2028年5月毕业
         start_date: 2023-09
         end_date: present
         summary: |-
@@ -123,7 +124,7 @@ design:
     space_between_regular_entries: 0.55em
     space_between_text_based_entries: 0.20em
   entries:
-    date_and_location_width: 3.9cm
+    date_and_location_width: 3.8cm
     highlights:
       bullet: "-"
       space_above: 0.10cm
@@ -137,7 +138,9 @@ design:
       main_column: |-
         **INSTITUTION**
         **DEGREE**，AREA；SUMMARY
-      date_and_location_column: DATE
+      date_and_location_column: |-
+        DATE
+        EXPECTED_GRADUATION
     experience_entry:
       main_column: |-
         **COMPANY**

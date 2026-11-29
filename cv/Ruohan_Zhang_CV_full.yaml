@@ -23,6 +23,7 @@ cv:
       - institution: University of Illinois Urbana-Champaign
         area: Electrical and Computer Engineering
         degree: Ph.D.
+        expected_graduation: Expected May 2028
         location: IL, US
         start_date: 2023-09
         end_date: present
@@ -155,7 +156,9 @@ design:
       main_column: |-
         **INSTITUTION**, LOCATION
         **DEGREE** in AREA; SUMMARY
-      date_and_location_column: DATE
+      date_and_location_column: |-
+        DATE
+        EXPECTED_GRADUATION
     experience_entry:
       main_column: |-
         **COMPANY**
