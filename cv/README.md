@@ -11,10 +11,10 @@
 Keep dates, publication records, links, and research results consistent across
 versions. The one-page versions share the same order: education, research
 experience, publications, skills, then honors and service. The Chinese resume
-adds a headline with the target role and shows publication titles, venues,
-author position, and links; full author lists remain in the YAML.
+adds a headline with the target role. Each publication is a compact citation
+with the author list, venue, year, and links. The candidate’s name is bold.
 
-The Chinese resume uses one A4 page with 10 pt body text. Songti SC supplies
+The Chinese resume uses one A4 page with 10.5 pt body text. Songti SC supplies
 Chinese characters, and Charter supplies Latin text and numbers, matching the
 English CV's serif style. Both fonts are available on macOS and embedded in the
 PDF. The small `engineeringclassic/Preamble.j2.typ` override pairs the fonts

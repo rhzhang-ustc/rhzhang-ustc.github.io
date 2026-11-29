@@ -2,7 +2,7 @@
 # Chinese resume for research and engineering applications in China.
 # Adapt selection and emphasis to the audience; verify facts against the English CV.
 cv:
-  name: 张若涵 (Ruohan Zhang)
+  name: 张若涵
   headline: 求职方向：机器人感知与操作研发
   email: rz21@illinois.edu
   custom_connections:
@@ -95,7 +95,7 @@ cv:
         short_venue: IEEE RA-L
         date: 2026
         authorship: 第一作者
-        links: '[项目主页](https://fruittouch-dev.github.io/fruittouch/)'
+        links: '[项目主页](https://fruittouch-dev.github.io/fruittouch/) · [arXiv](https://arxiv.org/abs/2602.18991)'
       - title: 'PneuGelSight: Soft Robotic Vision-Based Proprioception and Tactile Sensing'
         authors: ['**Zhang, R.**', 'Yoo, U.', 'Li, Y.', 'Agarwal, A.', 'Yuan, W.']
         journal: The International Journal of Robotics Research (IJRR)
