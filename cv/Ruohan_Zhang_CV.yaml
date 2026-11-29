@@ -58,7 +58,7 @@ cv:
           - '**Diffusion models for object tracking.** Developed a diffusion-model-based object tracking pipeline under heavy occlusion, reaching state of the art at the time; improved speed and memory usage on large-scale datasets.'
 
     Publications:
-      - bullet: '**Zhang, R.**, Yuan, W. "Learning Exploratory Procedures for Active Physical Perception," *In submission to RSS 2027*'
+      - bullet: '**Zhang, R.**, Yuan, W. "Learning Exploratory Procedures for Active Physical Perception," *In submission to RSS 2027* [[Webpage](https://ruohan-zhang.com/learning-to-probe/)]'
       - bullet: '**Zhang, R.**, Mirzaee, M. A., Yuan, W. "FruitTouch: A Perceptive Gripper for Gentle and Scalable Fruit Harvesting," *IEEE RA-L, 2026* [[Webpage](https://fruittouch-dev.github.io/fruittouch/)]'
       - bullet: 'Crowder, D., **Zhang, R.**, Block, A. E., Yuan, W. "Requirement-Driven Design of Whole-Body Social Tactile Sensing via Virtual Human-Robot Interaction," *IEEE/RSJ IROS, 2026* [[arXiv](https://arxiv.org/abs/2607.11690)]'
       - bullet: '**Zhang, R.**, Yoo, U., Li, Y., Agarwal, A., Yuan, W. "PneuGelSight: Soft Robotic Vision-Based Proprioception and Tactile Sensing," *IJRR, 2025* [[Webpage](https://ruohan-zhang.com/PneuGelSight-project/), [arXiv](https://arxiv.org/abs/2508.18443)]'

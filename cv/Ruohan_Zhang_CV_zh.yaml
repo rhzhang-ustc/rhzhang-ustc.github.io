@@ -55,6 +55,7 @@ cv:
         short_venue: RSS（在投）
         date: 2027
         authorship: 第一作者
+        links: '[项目主页](https://ruohan-zhang.com/learning-to-probe/)'
       - title: 'FruitTouch: A Perceptive Gripper for Gentle and Scalable Fruit Harvesting'
         authors: ['**Zhang, R.**', 'Mirzaee, M. A.', 'Yuan, W.']
         journal: IEEE Robotics and Automation Letters (RA-L)
