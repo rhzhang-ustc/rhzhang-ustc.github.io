@@ -29,11 +29,14 @@ My research lies at the intersection of **robot perception, tactile sensing, and
 <div class="pub-list">
 
 <div class="pub-item pub-item--media">
-  <div class="pub-thumb"><img src="/images/active_perception_thumbnail-simulated.png" alt="A robot probes a can, estimates its mass and friction, and uses the estimate" loading="lazy"></div>
+  <a class="pub-thumb" href="https://ruohan-zhang.com/learning-to-probe/"><img src="/images/active_perception_thumbnail-simulated.png" alt="A robot probes a can, estimates its mass and friction, and uses the estimate" loading="lazy"></a>
   <div class="pub-body">
-    <h3 class="pub-title">Learning Exploratory Procedures for Active Physical Perception</h3>
+    <h3 class="pub-title"><a href="https://ruohan-zhang.com/learning-to-probe/">Learning Exploratory Procedures for Active Physical Perception</a></h3>
     <p class="pub-authors"><span class="pub-me">Ruohan Zhang</span>, Wenzhen Yuan</p>
     <p class="pub-venue">In submission to Robotics: Science and Systems (RSS), 2027</p>
+    <p class="pub-links">
+      <a href="https://ruohan-zhang.com/learning-to-probe/">Website</a>
+    </p>
   </div>
 </div>
 

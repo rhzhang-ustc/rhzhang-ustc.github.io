@@ -27,11 +27,14 @@ title: ""
 <div class="pub-list">
 
 <div class="pub-item pub-item--media">
-  <div class="pub-thumb"><img src="/images/active_perception_thumbnail-simulated.png" alt="A robot probes a can, estimates its mass and friction, and uses the estimate" loading="lazy"></div>
+  <a class="pub-thumb" href="https://ruohan-zhang.com/learning-to-probe/"><img src="/images/active_perception_thumbnail-simulated.png" alt="A robot probes a can, estimates its mass and friction, and uses the estimate" loading="lazy"></a>
   <div class="pub-body">
-    <h3 class="pub-title">Learning Exploratory Procedures for Active Physical Perception</h3>
+    <h3 class="pub-title"><a href="https://ruohan-zhang.com/learning-to-probe/">Learning Exploratory Procedures for Active Physical Perception</a></h3>
     <p class="pub-authors"><span class="pub-me">Ruohan Zhang</span>, Wenzhen Yuan</p>
     <p class="pub-venue">在投：Robotics: Science and Systems (RSS), 2027</p>
+    <p class="pub-links">
+      <a href="https://ruohan-zhang.com/learning-to-probe/">项目主页</a>
+    </p>
   </div>
 </div>
 
