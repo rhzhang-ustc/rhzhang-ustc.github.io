@@ -100,14 +100,14 @@
   margin: 6px 0 0;
   text-align: right;
   font-size: 15px;
+}
 
-  a {
-    color: #466c7e;
-    text-underline-offset: 3px;
-    text-decoration-color: #bdc9ce;
+.daily-thought__note a {
+  color: #466c7e;
+  text-underline-offset: 3px;
+  text-decoration-color: #bdc9ce;
 
-    &:hover { text-decoration-color: currentColor; }
-  }
+  &:hover { text-decoration-color: currentColor; }
 }
 
 .daily-thought__image:not([hidden]) {

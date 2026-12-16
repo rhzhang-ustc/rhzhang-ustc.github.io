@@ -44,7 +44,15 @@ function showToday() {
   time.dateTime = new Date(date).toISOString().slice(0, 10);
   time.textContent = label.format(now);
   text.lang = thought[language] ? locale : (thought.en ? 'en' : 'zh-Hans');
-  text.textContent = thought[language] || thought.en || thought.zh;
+  const message = thought[language] || thought.en || thought.zh;
+  if (/^https?:\/\//i.test(thought.url)) {
+    const link = document.createElement('a');
+    link.href = thought.url;
+    link.textContent = message;
+    text.replaceChildren(link);
+  } else {
+    text.textContent = message;
+  }
 
   const author = thought.author || {};
   authorLink.textContent = author[language] || author.en || author.zh || '';

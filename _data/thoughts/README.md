@@ -10,6 +10,9 @@ zh: "下雨时，车窗把每一盏路灯都画成了水彩。"
 Either language can stand alone. Pages without a translation show the available text.
 Use plain text. For a longer note, use YAML's `|` for multiple lines.
 
+To make the whole thought clickable, add a top-level `url` with the full
+address, as in [02-slipland.yml](02-slipland.yml).
+
 For a signed quote, add an optional `author` block with an `en` or `zh` name
 and an optional homepage `url`. To show a screenshot below the thought, put it in
 `images/thoughts/` and set `image` to its filename. Visitors can tap it to enlarge
