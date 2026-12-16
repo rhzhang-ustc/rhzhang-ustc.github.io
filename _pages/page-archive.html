@@ -7,5 +7,6 @@ author_profile: false
 
 {% include base_path %}
 {% for post in site.pages %}
+  {% if post.url contains '/assets/' %}{% continue %}{% endif %}
   {% include archive-single.html %}
 {% endfor %}

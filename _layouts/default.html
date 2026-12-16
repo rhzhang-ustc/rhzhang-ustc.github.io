@@ -26,6 +26,9 @@ layout: compress
       </footer>
     </div>
 
+    {% if site.data.thoughts.size > 0 %}
+      {% include daily-thought.html %}
+    {% endif %}
     {% include scripts.html %}
 
   </body>
